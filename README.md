@@ -1,7 +1,10 @@
-
 # ePaper Prototype with Yaesu FT-818
 
+![eInk display on Raspberry PI connected to Yaesu FT-818](images/display-pi-818.jpg)
+
 See [Notes](NOTES.md) for device, build, and resource information
+
+The first phase [Proof of Concept repo on GitHub](https://github.com/k0emt/ePaperPoC)
 
 ## Requirements
 
